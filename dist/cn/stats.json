@@ -1,142 +1,142 @@
 {
-  "verified_at": "2026-12-10 03:34:54",
+  "verified_at": "2026-12-10 23:25:25",
   "verified_from": "GitHub Actions runner（海外机器）",
   "test_targets": [
     "http://www.gstatic.com/generate_204",
     "http://www.google.com/generate_204"
   ],
-  "candidates": 15730,
-  "alive": 1209,
+  "candidates": 15382,
+  "alive": 1059,
   "counts": {
-    "http": 537,
-    "hysteria2": 55,
-    "trojan": 16,
-    "vless": 157,
-    "ss": 346,
-    "vmess": 98
+    "http": 667,
+    "hysteria2": 15,
+    "trojan": 8,
+    "vless": 37,
+    "ss": 271,
+    "vmess": 61
   },
-  "http_total": 537,
-  "http_tls": 498,
+  "http_total": 667,
+  "http_tls": 608,
   "udp_egress": true,
   "skipped_protocols": [],
   "fastest": [
     {
-      "name": "https|Romania:443|21ms|zloi-user/ht",
-      "delay": 21,
+      "name": "https|The Netherlands:9251|8ms|zloi-user/ht",
+      "delay": 8,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|Romania:443|23ms|zloi-user/ht",
-      "delay": 23,
+      "name": "https|54.198.140.56:53394|9ms|proxifly/htt",
+      "delay": 9,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|United States:3172|75ms|zloi-user/ht",
-      "delay": 75,
+      "name": "https|44.200.234.67:53797|9ms|proxifly/htt",
+      "delay": 9,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|United States:9443|79ms|zloi-user/ht",
-      "delay": 79,
+      "name": "https|United States:9443|12ms|zloi-user/ht",
+      "delay": 12,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|United States:443|82ms|zloi-user/ht",
-      "delay": 82,
+      "name": "https|United States:9443|13ms|zloi-user/ht",
+      "delay": 13,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|United States:9443|83ms|zloi-user/ht",
-      "delay": 83,
+      "name": "https|54.198.140.56:31051|13ms|proxifly/htt",
+      "delay": 13,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|23.161.192.2:9443|83ms|proxifly/htt",
-      "delay": 83,
+      "name": "https|United States:443|15ms|zloi-user/ht",
+      "delay": 15,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|United States:8443|93ms|zloi-user/ht",
-      "delay": 93,
+      "name": "https|Romania:443|17ms|zloi-user/ht",
+      "delay": 17,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|United States:9443|104ms|zloi-user/ht",
-      "delay": 104,
+      "name": "https|United States:443|17ms|zloi-user/ht",
+      "delay": 17,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|United States:9443|105ms|zloi-user/ht",
-      "delay": 105,
+      "name": "https|United States:443|19ms|zloi-user/ht",
+      "delay": 19,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|198.44.142.27:9443|105ms|proxifly/htt",
-      "delay": 105,
+      "name": "https|United States:3172|19ms|zloi-user/ht",
+      "delay": 19,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|United States:443|106ms|zloi-user/ht",
-      "delay": 106,
+      "name": "https|Switzerland:40671|19ms|zloi-user/ht",
+      "delay": 19,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|United States:443|106ms|zloi-user/ht#12",
-      "delay": 106,
+      "name": "https|United States:9443|32ms|zloi-user/ht",
+      "delay": 32,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|United States:9443|107ms|zloi-user/ht",
-      "delay": 107,
+      "name": "https|United States:9443|34ms|zloi-user/ht",
+      "delay": 34,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|198.44.137.35:9443|108ms|proxifly/htt",
-      "delay": 108,
+      "name": "https|United States:9443|35ms|zloi-user/ht",
+      "delay": 35,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|United States:8443|111ms|zloi-user/ht",
-      "delay": 111,
+      "name": "https|United States:9443|38ms|zloi-user/ht",
+      "delay": 38,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|The Netherlands:18056|111ms|zloi-user/ht",
-      "delay": 111,
+      "name": "https|Romania:443|41ms|zloi-user/ht",
+      "delay": 41,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|84.20.16.97:443|112ms|proxifly/htt",
-      "delay": 112,
+      "name": "https|United States:8443|44ms|zloi-user/ht",
+      "delay": 44,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|The Netherlands:17743|112ms|zloi-user/ht",
-      "delay": 112,
+      "name": "https|United States:9443|50ms|zloi-user/ht",
+      "delay": 50,
       "type": "http",
       "tls": true
     },
     {
-      "name": "https|Canada:443|114ms|zloi-user/ht",
-      "delay": 114,
+      "name": "https|United States:9443|52ms|zloi-user/ht",
+      "delay": 52,
       "type": "http",
       "tls": true
     }
