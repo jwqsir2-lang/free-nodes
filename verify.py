@@ -47,6 +47,11 @@ CANDIDATE_URLS = [
 TEST_URLS = ["http://www.gstatic.com/generate_204", "http://www.google.com/generate_204"]
 DELAY_TIMEOUT_MS = int(os.environ.get("DELAY_TIMEOUT_MS", "5000"))
 CONCURRENCY = int(os.environ.get("CONCURRENCY", "96"))
+# 同一台服务器开上千个随机端口时（如无界浏览的 4 个 IP 占了 4669 条存活记录），
+# 测前每台最多测 10 个端口，免得挤掉其它服务器的测试名额；
+# 写订阅时每台只留延迟最快的 3 个，订阅回到几百个的正常体量。
+MAX_PER_SERVER_TEST = int(os.environ.get("MAX_PER_SERVER_TEST", "10"))
+MAX_PER_SERVER_OUTPUT = int(os.environ.get("MAX_PER_SERVER_OUTPUT", "3"))
 
 NET_PROXY = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
 if NET_PROXY:                       # 只用于下载候选文件
@@ -62,6 +67,20 @@ CLEAN_ENV = {k: v for k, v in os.environ.items()
 
 def log(*a):
     print(*a, flush=True)
+
+
+def cap_per_server(proxies, limit):
+    """同一 (type, server) 最多保留 limit 条，保持原有顺序（调用方先排好序）。"""
+    if limit <= 0:
+        return proxies
+    seen, out = {}, []
+    for p in proxies:
+        key = (p.get("type"), str(p.get("server", "")).lower())
+        if seen.get(key, 0) >= limit:
+            continue
+        seen[key] = seen.get(key, 0) + 1
+        out.append(p)
+    return out
 
 
 def free_port():
@@ -515,6 +534,11 @@ def build_outputs(proxies, results, meta=None):
     n_tls = sum(1 for p in ok if p.get("type") == "http" and p.get("tls"))
     prio = {"http": 0, "socks5": 1, "hysteria2": 2, "trojan": 3, "vless": 4, "ss": 5, "vmess": 6, "hysteria": 7, "tuic": 8}
     ok.sort(key=lambda x: (prio.get(x.get("type"), 9), x["_delay"]))
+    before_cap = len(ok)
+    ok = cap_per_server(ok, MAX_PER_SERVER_OUTPUT)
+    if len(ok) < before_cap:
+        log(f"同服务器限流：每台最多留最快的 {MAX_PER_SERVER_OUTPUT} 个，{before_cap} -> {len(ok)} 个")
+    n_tls = sum(1 for p in ok if p.get("type") == "http" and p.get("tls"))
     log(f"排序后可用节点 {len(ok)} 个：" + "，".join(
         f"{t} {c}" for t, c in
         sorted(((t, sum(1 for x in ok if x.get("type") == t)) for t in {x.get("type") for x in ok}),
@@ -655,9 +679,13 @@ def main():
     non_http = [p for p in all_cands if p.get("type") != "http"]
     http = [p for p in all_cands if p.get("type") == "http"]
     log(f"非 http 候选 {len(non_http)} 个（全部测），http 候选 {len(http)} 个")
+    # 优先留 https 来源和 443/8443 端口的，它们才可能是 TLS 代理
+    http.sort(key=lambda p: (not p.get("_tls_hint"), p["port"] not in TLS_LIKELY_PORTS))
+    before_cap = len(http)
+    http = cap_per_server(http, MAX_PER_SERVER_TEST)
+    if len(http) < before_cap:
+        log(f"http 同服务器限流：每台最多测 {MAX_PER_SERVER_TEST} 个端口，{before_cap} -> {len(http)} 个")
     if args.http_limit and len(http) > args.http_limit:
-        # 优先留 https 来源和 443/8443 端口的，它们才可能是 TLS 代理
-        http.sort(key=lambda p: (not p.get("_tls_hint"), p["port"] not in TLS_LIKELY_PORTS))
         log(f"http 只取前 {args.http_limit} 个（优先 TLS 可能性高的）")
         http = http[:args.http_limit]
     proxies = non_http + http
