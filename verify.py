@@ -52,6 +52,11 @@ CONCURRENCY = int(os.environ.get("CONCURRENCY", "96"))
 # 写订阅时每台只留延迟最快的 3 个，订阅回到几百个的正常体量。
 MAX_PER_SERVER_TEST = int(os.environ.get("MAX_PER_SERVER_TEST", "10"))
 MAX_PER_SERVER_OUTPUT = int(os.environ.get("MAX_PER_SERVER_OUTPUT", "3"))
+# 屏蔽名单：无界浏览（Dynamic Internet Technology）的 4 个 IP，
+# 每台开上千随机端口，测活一通过就把订阅撑到五千多，全部剔除。
+BLOCKED_SERVERS = {x.strip().lower() for x in os.environ.get(
+    "BLOCKED_SERVERS",
+    "65.49.68.84,65.49.2.84,64.62.219.84,65.49.14.154").split(",") if x.strip()}
 
 NET_PROXY = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
 if NET_PROXY:                       # 只用于下载候选文件
@@ -665,6 +670,12 @@ def main():
     if not os.path.exists(MIHOMO):
         raise SystemExit(f"找不到 mihomo：{MIHOMO}（可用 MIHOMO_BIN 指定路径）")
     all_cands = normalize(load_candidates(args.input))
+    if BLOCKED_SERVERS:
+        before = len(all_cands)
+        all_cands = [p for p in all_cands
+                     if str(p.get("server", "")).lower() not in BLOCKED_SERVERS]
+        if len(all_cands) < before:
+            log(f"屏蔽名单剔除 {before - len(all_cands)} 个候选（{sorted(BLOCKED_SERVERS)}）")
 
     udp_ok, udp_host = udp_egress_ok()
     log(f"UDP 出站探测：{'可用（回应来自 %s）' % udp_host if udp_ok else '❌ 不可用'}")
