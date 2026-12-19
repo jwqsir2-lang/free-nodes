@@ -126,13 +126,6 @@
     "found_at": "2026-12-19"
   },
   {
-    "name": "freesub/output/clash.yaml",
-    "url": "https://raw.githubusercontent.com/OgdenThomas/freesub/main/output/clash.yaml",
-    "fmt": "auto",
-    "from": "OgdenThomas/freesub",
-    "found_at": "2026-12-19"
-  },
-  {
     "name": "chunjinIP/output/clash.yaml",
     "url": "https://raw.githubusercontent.com/OutMan0010/chunjinIP/main/output/clash.yaml",
     "fmt": "auto",
@@ -172,6 +165,13 @@
     "url": "https://raw.githubusercontent.com/WillpowerJin/freesub/main/output/clash.yaml",
     "fmt": "auto",
     "from": "WillpowerJin/freesub",
+    "found_at": "2026-12-19"
+  },
+  {
+    "name": "mhdfbvjmB/output/clash.yaml",
+    "url": "https://raw.githubusercontent.com/callmebabahhh/mhdfbvjmB/main/output/clash.yaml",
+    "fmt": "auto",
+    "from": "callmebabahhh/mhdfbvjmB",
     "found_at": "2026-12-19"
   }
 ]

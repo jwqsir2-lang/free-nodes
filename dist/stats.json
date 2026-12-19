@@ -1,13 +1,13 @@
 {
-  "updated_utc8": "2026-12-20 00:31 (UTC+8)",
+  "updated_utc8": "2026-12-20 04:53 (UTC+8)",
   "candidates": 15000,
   "counts": {
-    "vmess": 607,
-    "trojan": 338,
-    "vless": 1068,
-    "ss": 311,
+    "vmess": 616,
+    "trojan": 339,
+    "vless": 1075,
+    "ss": 317,
     "hysteria2": 46,
-    "http": 12630
+    "http": 12607
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "peasoft/NoMoreWalls",
       "status": "ok",
-      "count": 342
+      "count": 357
     },
     {
       "name": "mahdibland/Eternity",
@@ -53,17 +53,17 @@
     {
       "name": "proxifly/http",
       "status": "ok",
-      "count": 5543
+      "count": 4004
     },
     {
       "name": "TheSpeedX/http",
       "status": "ok",
-      "count": 1870
+      "count": 2262
     },
     {
       "name": "monosans/http",
       "status": "ok",
-      "count": 1644
+      "count": 737
     },
     {
       "name": "zloi-user/https",
@@ -73,7 +73,7 @@
     {
       "name": "proxifly/https",
       "status": "ok",
-      "count": 705
+      "count": 717
     },
     {
       "name": "r00tee/Https",
@@ -93,7 +93,7 @@
     {
       "name": "roosterkid/HTTPS",
       "status": "ok",
-      "count": 125
+      "count": 109
     },
     {
       "name": "ShiftyTR/https",
@@ -103,57 +103,57 @@
     {
       "name": "v2ray_convert_clash/clash.ya",
       "status": "ok",
-      "count": 2696
+      "count": 2677
     },
     {
       "name": "freeIP/output/clash.yaml",
       "status": "ok",
-      "count": 2239
+      "count": 2324
     },
     {
       "name": "wangmian/output/clash.yaml",
       "status": "ok",
-      "count": 2278
+      "count": 2261
     },
     {
       "name": "free-proxy-list/http.txt",
       "status": "ok",
-      "count": 351
+      "count": 370
     },
     {
       "name": "free-sub/output/clash.yaml",
       "status": "ok",
-      "count": 2325
+      "count": 2257
     },
     {
       "name": "free-home-broadband-subscrip",
       "status": "ok",
-      "count": 2288
+      "count": 2257
     },
     {
       "name": "free-vpn-subscriptions/outpu",
       "status": "ok",
-      "count": 1991
+      "count": 1995
     },
     {
       "name": "cfhomip/output/clash.yaml",
       "status": "ok",
-      "count": 2329
+      "count": 2250
     },
     {
       "name": "freeip/output/clash.yaml",
       "status": "ok",
-      "count": 2269
+      "count": 2326
     },
     {
       "name": "sub/output/clash.yaml",
       "status": "ok",
-      "count": 1397
+      "count": 1471
     },
     {
       "name": "freeip/output/clash.yaml",
       "status": "ok",
-      "count": 2264
+      "count": 2332
     },
     {
       "name": "daiqiulin/output/clash.yaml",
@@ -163,7 +163,7 @@
     {
       "name": "WINPN/output/clash.yaml",
       "status": "ok",
-      "count": 1436
+      "count": 1397
     },
     {
       "name": "kingkiss/output/clash.yaml",
@@ -173,27 +173,22 @@
     {
       "name": "sun/output/clash.yaml",
       "status": "ok",
-      "count": 1428
+      "count": 1395
     },
     {
       "name": "freesub/output/clash.yaml",
       "status": "ok",
-      "count": 2328
+      "count": 2239
     },
     {
       "name": "shuaipotsub260909/output/cla",
       "status": "ok",
-      "count": 2254
+      "count": 2325
     },
     {
       "name": "proxy-list/http.txt",
       "status": "ok",
-      "count": 713
-    },
-    {
-      "name": "freesub/output/clash.yaml",
-      "status": "ok",
-      "count": 648
+      "count": 486
     },
     {
       "name": "chunjinIP/output/clash.yaml",
@@ -203,12 +198,12 @@
     {
       "name": "chunjinIP2/output/clash.yaml",
       "status": "ok",
-      "count": 1404
+      "count": 1443
     },
     {
       "name": "freesub/output/clash.yaml",
       "status": "ok",
-      "count": 2246
+      "count": 2328
     },
     {
       "name": "123/output/clash.yaml",
@@ -218,13 +213,18 @@
     {
       "name": "freeTami/output/clash.yaml",
       "status": "ok",
-      "count": 2263
+      "count": 2325
     },
     {
       "name": "freesub/output/clash.yaml",
       "status": "ok",
-      "count": 1429
+      "count": 1394
+    },
+    {
+      "name": "mhdfbvjmB/output/clash.yaml",
+      "status": "ok",
+      "count": 2290
     }
   ],
-  "seconds": 34.1
+  "seconds": 27.6
 }
