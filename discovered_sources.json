@@ -70,6 +70,13 @@
     "found_at": "2026-12-20"
   },
   {
+    "name": "aenet-subs/nodes.txt",
+    "url": "https://raw.githubusercontent.com/Elmoshy/aenet-subs/main/nodes.txt",
+    "fmt": "auto",
+    "from": "Elmoshy/aenet-subs",
+    "found_at": "2026-12-20"
+  },
+  {
     "name": "freeip/output/clash.yaml",
     "url": "https://raw.githubusercontent.com/Emptyxinge/freeip/main/output/clash.yaml",
     "fmt": "auto",
@@ -165,13 +172,6 @@
     "url": "https://raw.githubusercontent.com/WillpowerJin/freesub/main/output/clash.yaml",
     "fmt": "auto",
     "from": "WillpowerJin/freesub",
-    "found_at": "2026-12-20"
-  },
-  {
-    "name": "free-zhuzhai-ip/output/clash.yaml",
-    "url": "https://raw.githubusercontent.com/awingcz-proton/free-zhuzhai-ip/main/output/clash.yaml",
-    "fmt": "auto",
-    "from": "awingcz-proton/free-zhuzhai-ip",
     "found_at": "2026-12-20"
   }
 ]
