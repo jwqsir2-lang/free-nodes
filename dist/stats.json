@@ -1,14 +1,14 @@
 {
-  "updated_utc8": "2026-12-25 12:39 (UTC+8)",
+  "updated_utc8": "2026-12-25 21:02 (UTC+8)",
   "candidates": 15000,
   "counts": {
-    "vless": 1078,
-    "trojan": 363,
-    "vmess": 1208,
-    "ss": 329,
+    "vless": 1020,
+    "trojan": 352,
+    "vmess": 1228,
+    "ss": 326,
     "hysteria2": 43,
-    "socks5": 6,
-    "http": 11973
+    "socks5": 2,
+    "http": 12029
   },
   "sources": [
     {
@@ -19,12 +19,12 @@
     {
       "name": "ermaozi/get_subscribe",
       "status": "ok",
-      "count": 400
+      "count": 424
     },
     {
       "name": "peasoft/NoMoreWalls",
       "status": "ok",
-      "count": 359
+      "count": 367
     },
     {
       "name": "mahdibland/Eternity",
@@ -39,7 +39,7 @@
     {
       "name": "Pawdroid/Free-servers",
       "status": "ok",
-      "count": 11
+      "count": 10
     },
     {
       "name": "ripaojiedian/freenode",
@@ -54,27 +54,27 @@
     {
       "name": "proxifly/http",
       "status": "ok",
-      "count": 5280
+      "count": 5683
     },
     {
       "name": "TheSpeedX/http",
       "status": "ok",
-      "count": 2850
+      "count": 2266
     },
     {
       "name": "monosans/http",
       "status": "ok",
-      "count": 1311
+      "count": 1298
     },
     {
       "name": "zloi-user/https",
       "status": "ok",
-      "count": 4119
+      "count": 1792
     },
     {
       "name": "proxifly/https",
       "status": "ok",
-      "count": 677
+      "count": 732
     },
     {
       "name": "r00tee/Https",
@@ -94,7 +94,7 @@
     {
       "name": "roosterkid/HTTPS",
       "status": "ok",
-      "count": 147
+      "count": 139
     },
     {
       "name": "ShiftyTR/https",
@@ -104,12 +104,12 @@
     {
       "name": "v2ray_convert_clash/clash.ya",
       "status": "ok",
-      "count": 4129
+      "count": 4091
     },
     {
       "name": "freeIP/output/clash.yaml",
       "status": "ok",
-      "count": 2692
+      "count": 2461
     },
     {
       "name": "wangmian/output/clash.yaml",
@@ -119,7 +119,7 @@
     {
       "name": "free-proxy-list/http.txt",
       "status": "ok",
-      "count": 778
+      "count": 517
     },
     {
       "name": "free-sub/output/clash.yaml",
@@ -139,7 +139,7 @@
     {
       "name": "free-vpn-subscriptions/outpu",
       "status": "ok",
-      "count": 1992
+      "count": 1994
     },
     {
       "name": "cfhomip/output/clash.yaml",
@@ -149,12 +149,12 @@
     {
       "name": "freeip/output/clash.yaml",
       "status": "ok",
-      "count": 2664
+      "count": 2509
     },
     {
       "name": "sub/output/clash.yaml",
       "status": "ok",
-      "count": 1958
+      "count": 1894
     },
     {
       "name": "aenet-subs/nodes.txt",
@@ -164,7 +164,7 @@
     {
       "name": "freeip/output/clash.yaml",
       "status": "ok",
-      "count": 2721
+      "count": 2505
     },
     {
       "name": "daiqiulin/output/clash.yaml",
@@ -179,7 +179,7 @@
     {
       "name": "kingkiss/output/clash.yaml",
       "status": "ok",
-      "count": 3337
+      "count": 4013
     },
     {
       "name": "free-network-resources/dist/",
@@ -189,7 +189,7 @@
     {
       "name": "sun/output/clash.yaml",
       "status": "ok",
-      "count": 1979
+      "count": 1927
     },
     {
       "name": "freesub/output/clash.yaml",
@@ -199,33 +199,33 @@
     {
       "name": "shuaipotsub260909/output/cla",
       "status": "ok",
-      "count": 2719
+      "count": 2495
     },
     {
       "name": "proxy-list/http.txt",
       "status": "ok",
-      "count": 604
+      "count": 740
     },
     {
       "name": "chunjinIP/output/clash.yaml",
       "status": "ok",
-      "count": 2713
+      "count": 2501
     },
     {
       "name": "chunjinIP2/output/clash.yaml",
       "status": "ok",
-      "count": 1961
+      "count": 1899
     },
     {
       "name": "freesub/output/clash.yaml",
       "status": "ok",
-      "count": 2719
+      "count": 2498
     },
     {
       "name": "123/output/clash.yaml",
       "status": "ok",
-      "count": 2690
+      "count": 2464
     }
   ],
-  "seconds": 40.7
+  "seconds": 35.5
 }
