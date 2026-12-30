@@ -112,13 +112,6 @@
     "found_at": "2026-12-30"
   },
   {
-    "name": "free-network-resources/dist/clash.yaml",
-    "url": "https://raw.githubusercontent.com/KJKuangYoutube/free-network-resources/main/dist/clash.yaml",
-    "fmt": "auto",
-    "from": "KJKuangYoutube/free-network-resources",
-    "found_at": "2026-12-30"
-  },
-  {
     "name": "sun/output/clash.yaml",
     "url": "https://raw.githubusercontent.com/Lostar-sir/sun/main/output/clash.yaml",
     "fmt": "auto",
@@ -172,6 +165,13 @@
     "url": "https://raw.githubusercontent.com/charleswei118/freesub2/main/output/clash.yaml",
     "fmt": "auto",
     "from": "charleswei118/freesub2",
+    "found_at": "2026-12-30"
+  },
+  {
+    "name": "czrbxh1/output/clash.yaml",
+    "url": "https://raw.githubusercontent.com/czrbbxh2-ship-it/czrbxh1/main/output/clash.yaml",
+    "fmt": "auto",
+    "from": "czrbbxh2-ship-it/czrbxh1",
     "found_at": "2026-12-30"
   }
 ]
