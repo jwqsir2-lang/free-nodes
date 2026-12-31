@@ -161,17 +161,17 @@
     "found_at": "2026-12-31"
   },
   {
-    "name": "freesub2/output/clash.yaml",
-    "url": "https://raw.githubusercontent.com/charleswei118/freesub2/main/output/clash.yaml",
+    "name": "123/output/clash.yaml",
+    "url": "https://raw.githubusercontent.com/STFKLM/123/main/output/clash.yaml",
     "fmt": "auto",
-    "from": "charleswei118/freesub2",
+    "from": "STFKLM/123",
     "found_at": "2026-12-31"
   },
   {
-    "name": "czrbxh1/output/clash.yaml",
-    "url": "https://raw.githubusercontent.com/czrbbxh2-ship-it/czrbxh1/main/output/clash.yaml",
+    "name": "ly910/output/clash.yaml",
+    "url": "https://raw.githubusercontent.com/andy1516744/ly910/main/output/clash.yaml",
     "fmt": "auto",
-    "from": "czrbbxh2-ship-it/czrbxh1",
+    "from": "andy1516744/ly910",
     "found_at": "2026-12-31"
   }
 ]
